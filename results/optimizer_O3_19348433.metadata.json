@@ -1,0 +1,49 @@
+{
+  "mode": "latency",
+  "host": "cn037",
+  "date_utc": "2026-11-12T09:59:55.720675+00:00",
+  "compiler": "gcc (GCC) 12.2.0",
+  "optimization": "-O3",
+  "sanitizer": "none",
+  "affinity_allowed": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+  ],
+  "platform": "Linux-4.18.0-193.6.3.el8_2.x86_64-x86_64-with-glibc2.28",
+  "slurm": {
+    "SLURM_CPUS_PER_TASK": "16",
+    "SLURM_JOB_NODELIST": "cn037",
+    "SLURM_JOB_PARTITION": "compute",
+    "SLURM_JOB_ID": "19348433"
+  },
+  "settings": {
+    "mode": "latency",
+    "sizes": "100,1000,10000,100000,1000000,2000000",
+    "distributions": "random",
+    "cores": "4",
+    "levels": "0,2,3,4",
+    "seeds": "1,2,3,4,5",
+    "reps": 3,
+    "optimization": "-O3",
+    "sanitizer": "none",
+    "timeout": 40,
+    "max_runs": 0,
+    "output": "results/optimizer_O3_19348433.csv"
+  },
+  "binary": "experiments/build/original_O3",
+  "total_runs": 540
+}

@@ -1,0 +1,37 @@
+{
+  "mode": "smoke",
+  "host": "cn114",
+  "date_utc": "2026-11-07T20:00:07.396119+00:00",
+  "compiler": "gcc (GCC) 12.2.0",
+  "optimization": "-O2",
+  "sanitizer": "none",
+  "affinity_allowed": [
+    89,
+    90,
+    91,
+    93
+  ],
+  "platform": "Linux-4.18.0-193.6.3.el8_2.x86_64-x86_64-with-glibc2.28",
+  "slurm": {
+    "SLURM_CPUS_PER_TASK": "4",
+    "SLURM_JOB_NODELIST": "cn114",
+    "SLURM_JOB_PARTITION": "compute",
+    "SLURM_JOB_ID": "19143901"
+  },
+  "settings": {
+    "mode": "smoke",
+    "sizes": "0,1,2,100,1000",
+    "distributions": "random,sorted,reverse,equal,few_unique",
+    "cores": "1,2",
+    "levels": "0,1,2",
+    "seeds": "1,2",
+    "reps": 1,
+    "optimization": "-O2",
+    "sanitizer": "none",
+    "timeout": 40,
+    "max_runs": 0,
+    "output": "results/smoke_19143901.csv"
+  },
+  "binary": "experiments/build/original_O2",
+  "total_runs": 500
+}
