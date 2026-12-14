@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """SMPE Parallel Quicksort figures from the existing Jubail raw CSV files.
-Run from project root: python3 experiments/generate_smpe_figures.py
+Run from project root: python3 experiments/generate_figures.py
 """
 import csv, math, statistics
 from collections import defaultdict
